@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="./styçeeeeeeeees.css">
+</head>
+<body>
+<div class="container" id="container">
+    <h1>Cadastro de Produtos</h1>
+    <form id="form">
+        <label for="name">Name</label>
+        <input type="text" name="name" id="name" placeholder="Digite seu nome" required>
+        <label for="price">Preço: </label>
+        <input type="number" name="price" id="price" placeholder="Digite o preço" required>
+        <label for="availability">Disponibilidade: </label>
+        <select name="availability" id="availability">
+            <option value="available">Disponive</option>
+            <option value="unavailable">Tem nao</option>
+        </select>
+        <br><br>
+        <input type="hidden" name="id" id="productId">
+        <button type="submit">Enviar</button>
+        <button type="button" id="cancel">Cancelar</button>
+    </form>
+    <h2>Listaproditos</h2>
+    <table>
+        <thead>
+        <tr>
+            <td>Name</td>
+            <td>Preço</td>
+            <td>disponibibibilildade</td>
+            <td>acoes</td>
+        </tr>
+        </thead>
+        <tbody>
+<!--        js-->
+        </tbody>
+    </table>
+</div>
+    <script src="./script.js"></script>
+</body>
+</html>
